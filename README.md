@@ -12,8 +12,7 @@ This implementation uses the **Backtracking Search** algorithm enhanced with **F
 ## File Structure
 * `solve.py`: The main entry point script that handles file I/O and initiates the search.
 * `SudokuMine.py`: The class file defining the CSP formulation (variables, domains, constraints) and the solver logic.
-* `Input/`: Directory containing input test files (e.g., `input1.txt`).
-* `Output/`: Directory where solution files will be saved.
+* `test/`: Directory containing input test files (e.g., `input1.txt`) and corresponding output.
 
 ## Usage
 The program is run from the command line. It requires the path to the data folder and the name of the input file.
